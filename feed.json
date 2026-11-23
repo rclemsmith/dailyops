@@ -1,69 +1,173 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "items": [
   {
-   "title": "Amazon Threat Intelligence observes threat actors running cybercrime campaigns with ARTEX AI agents",
-   "url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
+   "title": "Amazon CloudWatch Query Studio now supports saved queries",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-query-studio-saved-queries",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
+   "url": "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Flux v2.10.1",
+   "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1",
+   "source": "Flux",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
+   "url": "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/",
    "source": "AWS Security Blog",
    "category": "aws",
    "kind": "news",
-   "date": "2026-11-13"
+   "date": "2026-11-20"
   },
   {
-   "title": "AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/",
+   "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
+   "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Amazon CloudWatch extends the PromQL query window to 30 days",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudwatch-promql-query-30days/",
    "source": "AWS What's New",
    "category": "aws",
    "kind": "news",
-   "date": "2026-11-13"
+   "date": "2026-11-20"
   },
   {
-   "title": "CNCF Recognizes Cloud Native Champions in 2026 Community Awards",
-   "url": "https://www.cncf.io/announcements/2026/11/12/cncf-recognizes-cloud-native-champions-in-2026-community-awards/",
+   "title": "How to support your app on Kubernetes environments you don’t control",
+   "url": "https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
-   "date": "2026-11-12"
+   "date": "2026-11-19"
   },
   {
-   "title": "Gang scheduling and topology-aware placement for AI training in Kubernetes",
-   "url": "https://www.cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-12"
-  },
-  {
-   "title": "Actions for ARM32 Linux & Windows retirement",
-   "url": "https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement",
+   "title": "Red Hat Enterprise Linux runner images now generally available",
+   "url": "https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available",
    "source": "GitHub Changelog",
    "category": "cicd",
    "kind": "news",
-   "date": "2026-11-12"
+   "date": "2026-11-19"
   },
   {
-   "title": "Amazon MWAA now supports fine-grained access control with IAM Identity Center and multi-team environments",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/mwaa-fine-grained-access-control/",
-   "source": "AWS What's New",
+   "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
+   "url": "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/",
+   "source": "AWS Security Blog",
    "category": "aws",
    "kind": "news",
-   "date": "2026-11-12"
+   "date": "2026-11-19"
   },
   {
-   "title": "Backstage v1.56.5",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.56.5",
+   "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
+   "url": "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Argo CD v3.6.2",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.2",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Argo CD v3.5.8",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.8",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Argo CD v3.4.14",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.14",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Backstage v1.57.1",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.57.1",
    "source": "Backstage",
    "category": "platform",
    "kind": "release",
-   "date": "2026-11-12"
+   "date": "2026-11-18"
   },
   {
-   "title": "Backstage v1.55.4",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.55.4",
+   "title": "Backstage v1.54.12",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.54.12",
    "source": "Backstage",
    "category": "platform",
    "kind": "release",
-   "date": "2026-11-12"
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Backstage v1.56.6",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.56.6",
+   "source": "Backstage",
+   "category": "platform",
+   "kind": "release",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Cilium 1.20.5",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.20.5",
+   "source": "Cilium",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Cilium 1.19.11",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.19.11",
+   "source": "Cilium",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Cilium 1.18.17",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.18.17",
+   "source": "Cilium",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Scheduling the removal of the kube-proxy IPVS backend",
+   "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-16"
   },
   {
    "title": "Kyverno v1.20.0",
@@ -74,52 +178,12 @@
    "date": "2026-11-12"
   },
   {
-   "title": "Introducing CNCF User Groups: Long-lived homes for End User collaboration",
-   "url": "https://www.cncf.io/blog/2026/11/11/introducing-cncf-user-groups-long-lived-homes-for-end-user-collaboration/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "Ease of use and secure defaults in the new AWS experience",
-   "url": "https://aws.amazon.com/blogs/security/ease-of-use-and-secure-defaults-in-the-new-aws-experience/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-11"
-  },
-  {
-   "title": "Part 4 – Cybersecurity journeys: What I’d tell my younger self",
-   "url": "https://aws.amazon.com/blogs/security/part-4-cybersecurity-journeys-what-id-tell-my-younger-self/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-11"
-  },
-  {
    "title": "From insight to action: improving infrastructure risk posture with Terraform and Concert",
    "url": "https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c",
    "source": "HashiCorp Blog",
    "category": "iac",
    "kind": "news",
    "date": "2026-11-10"
-  },
-  {
-   "title": "Announcing Accelerated Compute Insights for Amazon CloudWatch",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/accelerated-compute-insights-cloudwatch/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Backstage v1.56.4",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.56.4",
-   "source": "Backstage",
-   "category": "platform",
-   "kind": "release",
-   "date": "2026-11-09"
   },
   {
    "title": "Migrate Sentinel and OPA policies to Terraform policy faster with the Terraform policy agent",
@@ -170,22 +234,6 @@
    "date": "2026-11-04"
   },
   {
-   "title": "Argo CD v3.6.1",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.1",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-04"
-  },
-  {
-   "title": "Argo CD gitops-engine/v3.6.1",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.1",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-04"
-  },
-  {
    "title": "Argo Rollouts v1.10.2",
    "url": "https://github.com/argoproj/argo-rollouts/releases/tag/v1.10.2",
    "source": "Argo Rollouts",
@@ -200,14 +248,6 @@
    "category": "cicd",
    "kind": "release",
    "date": "2026-11-04"
-  },
-  {
-   "title": "Argo CD v3.6.0",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.0",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-03"
   },
   {
    "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
@@ -254,30 +294,6 @@
    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
    "source": "Karpenter",
    "category": "k8s",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Cilium 1.20.4",
-   "url": "https://github.com/cilium/cilium/releases/tag/1.20.4",
-   "source": "Cilium",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Cilium 1.19.10",
-   "url": "https://github.com/cilium/cilium/releases/tag/1.19.10",
-   "source": "Cilium",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Cilium 1.18.16",
-   "url": "https://github.com/cilium/cilium/releases/tag/1.18.16",
-   "source": "Cilium",
-   "category": "sec",
    "kind": "release",
    "date": "2026-10-23"
   },
@@ -352,14 +368,6 @@
    "category": "k8s",
    "kind": "release",
    "date": "2026-10-16"
-  },
-  {
-   "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
-   "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-10-14"
   },
   {
    "title": "Trivy v0.76.0",
