@@ -1,27 +1,195 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "items": [
   {
-   "title": "Amazon CloudWatch Query Studio now supports saved queries",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-query-studio-saved-queries",
-   "source": "AWS What's New",
-   "category": "aws",
+   "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+   "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+   "source": "CNCF Blog",
+   "category": "k8s",
    "kind": "news",
-   "date": "2026-11-21"
+   "date": "2026-11-30"
   },
   {
-   "title": "Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure",
+   "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
    "source": "AWS What's New",
    "category": "aws",
    "kind": "news",
-   "date": "2026-11-21"
+   "date": "2026-11-29"
+  },
+  {
+   "title": "AWS announces the public preview of AWS IAM Credential Broker",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Amazon CloudWatch now supports profiles (preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Backstage v1.57.4",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.57.4",
+   "source": "Backstage",
+   "category": "platform",
+   "kind": "release",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Backstage v1.56.7",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.56.7",
+   "source": "Backstage",
+   "category": "platform",
+   "kind": "release",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Backstage v1.54.13",
+   "url": "https://github.com/backstage/backstage/releases/tag/v1.54.13",
+   "source": "Backstage",
+   "category": "platform",
+   "kind": "release",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Make post-quantum cryptography updates routine with AWS-LC",
+   "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
+   "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "ICYMI: October 2026 @AWS Security",
+   "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
+   "url": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Cosign v3.1.6",
+   "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
+   "source": "Cosign",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Crossplane v2.4.4",
+   "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.4",
+   "source": "Crossplane",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Crossplane v2.3.8",
+   "url": "https://github.com/crossplane/crossplane/releases/tag/v2.3.8",
+   "source": "Crossplane",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Crossplane v1.20.15",
+   "url": "https://github.com/crossplane/crossplane/releases/tag/v1.20.15",
+   "source": "Crossplane",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Argo CD v3.6.3",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Argo CD v3.5.9",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.9",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Argo CD v3.4.15",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.15",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Cosign v3.1.5",
+   "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.5",
+   "source": "Cosign",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Kubernetes v1.38 Sneak Peek",
+   "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
+   "url": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more",
+   "source": "HashiCorp Blog",
+   "category": "iac",
+   "kind": "news",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "OpenTofu v1.13.10",
+   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.10",
+   "source": "OpenTofu",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-11-23"
   },
   {
    "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
    "url": "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/",
    "source": "CNCF Blog",
    "category": "k8s",
+   "kind": "news",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
+   "url": "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity",
+   "source": "HashiCorp Blog",
+   "category": "iac",
    "kind": "news",
    "date": "2026-11-20"
   },
@@ -34,107 +202,11 @@
    "date": "2026-11-20"
   },
   {
-   "title": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
-   "url": "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/",
-   "source": "AWS Security Blog",
-   "category": "aws",
+   "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
+   "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
+   "source": "HashiCorp Blog",
+   "category": "iac",
    "kind": "news",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
-   "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Amazon CloudWatch extends the PromQL query window to 30 days",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudwatch-promql-query-30days/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "How to support your app on Kubernetes environments you don’t control",
-   "url": "https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Red Hat Enterprise Linux runner images now generally available",
-   "url": "https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available",
-   "source": "GitHub Changelog",
-   "category": "cicd",
-   "kind": "news",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
-   "url": "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
-   "url": "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Argo CD v3.6.2",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.2",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Argo CD v3.5.8",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.8",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Argo CD v3.4.14",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.14",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Backstage v1.57.1",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.57.1",
-   "source": "Backstage",
-   "category": "platform",
-   "kind": "release",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Backstage v1.54.12",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.54.12",
-   "source": "Backstage",
-   "category": "platform",
-   "kind": "release",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "Backstage v1.56.6",
-   "url": "https://github.com/backstage/backstage/releases/tag/v1.56.6",
-   "source": "Backstage",
-   "category": "platform",
-   "kind": "release",
    "date": "2026-11-18"
   },
   {
@@ -178,30 +250,6 @@
    "date": "2026-11-12"
   },
   {
-   "title": "From insight to action: improving infrastructure risk posture with Terraform and Concert",
-   "url": "https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c",
-   "source": "HashiCorp Blog",
-   "category": "iac",
-   "kind": "news",
-   "date": "2026-11-10"
-  },
-  {
-   "title": "Migrate Sentinel and OPA policies to Terraform policy faster with the Terraform policy agent",
-   "url": "https://www.hashicorp.com/blog/migrate-sentinel-and-opa-policies-to-terraform-policy-faster",
-   "source": "HashiCorp Blog",
-   "category": "iac",
-   "kind": "news",
-   "date": "2026-11-05"
-  },
-  {
-   "title": "Secure AI credentials from discovery to remediation with Vault Radar and Vault",
-   "url": "https://www.hashicorp.com/blog/secure-ai-credentials-from-discovery-to-remediation-with-vault-radar-and-vault",
-   "source": "HashiCorp Blog",
-   "category": "iac",
-   "kind": "news",
-   "date": "2026-11-05"
-  },
-  {
    "title": "OpenTofu v1.13.9",
    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.9",
    "source": "OpenTofu",
@@ -224,14 +272,6 @@
    "category": "sec",
    "kind": "release",
    "date": "2026-11-05"
-  },
-  {
-   "title": "OpenTofu v1.13.8",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.8",
-   "source": "OpenTofu",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-11-04"
   },
   {
    "title": "Argo Rollouts v1.10.2",
@@ -266,14 +306,6 @@
    "date": "2026-10-29"
   },
   {
-   "title": "Announcing the Workload Conformance Working Group",
-   "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-10-27"
-  },
-  {
    "title": "Flux v2.10.0",
    "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
    "source": "Flux",
@@ -304,30 +336,6 @@
    "category": "sec",
    "kind": "release",
    "date": "2026-10-23"
-  },
-  {
-   "title": "Crossplane v2.4.3",
-   "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.3",
-   "source": "Crossplane",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-10-22"
-  },
-  {
-   "title": "Crossplane v2.3.7",
-   "url": "https://github.com/crossplane/crossplane/releases/tag/v2.3.7",
-   "source": "Crossplane",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-10-22"
-  },
-  {
-   "title": "Crossplane v2.2.7",
-   "url": "https://github.com/crossplane/crossplane/releases/tag/v2.2.7",
-   "source": "Crossplane",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-10-22"
   },
   {
    "title": "Trivy v0.76.1",
@@ -368,30 +376,6 @@
    "category": "k8s",
    "kind": "release",
    "date": "2026-10-16"
-  },
-  {
-   "title": "Trivy v0.76.0",
-   "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.76.0",
-   "source": "Trivy",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-14"
-  },
-  {
-   "title": "Argo Rollouts v1.10.1",
-   "url": "https://github.com/argoproj/argo-rollouts/releases/tag/v1.10.1",
-   "source": "Argo Rollouts",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-10-12"
-  },
-  {
-   "title": "K8sGPT v0.4.40",
-   "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.40",
-   "source": "K8sGPT",
-   "category": "ai",
-   "kind": "release",
-   "date": "2026-10-09"
   }
  ]
 }
