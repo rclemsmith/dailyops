@@ -1,33 +1,169 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
   {
-   "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
-   "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+   "title": "Choosing a vendor-neutral AI coding harness",
+   "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "CRI-O ended support for container-level restore",
+   "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Karpenter v1.15.2",
+   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+   "source": "Karpenter",
+   "category": "k8s",
+   "kind": "release",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Karpenter v1.14.4",
+   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
+   "source": "Karpenter",
+   "category": "k8s",
+   "kind": "release",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Karpenter v1.15.1",
+   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
+   "source": "Karpenter",
+   "category": "k8s",
+   "kind": "release",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Introducing AWS Credential Daemon",
+   "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+   "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+   "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Accelerating the adoption of post-quantum cryptography",
+   "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Cosign v2.6.6",
+   "url": "https://github.com/sigstore/cosign/releases/tag/v2.6.6",
+   "source": "Cosign",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Cosign v3.1.6",
+   "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
+   "source": "Cosign",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Argo CD v3.6.4",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+   "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Argo CD v3.5.10",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.10",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Argo CD v3.4.16",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.16",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Trivy v0.77.0",
+   "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+   "source": "Trivy",
+   "category": "sec",
+   "kind": "release",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "OpenTofu v1.13.11",
+   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
+   "source": "OpenTofu",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "OpenTofu v1.12.13",
+   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.13",
+   "source": "OpenTofu",
+   "category": "iac",
+   "kind": "release",
    "date": "2026-11-30"
   },
   {
    "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "AWS announces the public preview of AWS IAM Credential Broker",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Amazon CloudWatch now supports profiles (preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
    "source": "AWS What's New",
    "category": "aws",
    "kind": "news",
@@ -58,46 +194,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "Make post-quantum cryptography updates routine with AWS-LC",
-   "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
-   "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-25"
-  },
-  {
-   "title": "ICYMI: October 2026 @AWS Security",
-   "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-25"
-  },
-  {
-   "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
-   "url": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-25"
-  },
-  {
-   "title": "Cosign v3.1.6",
-   "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
-   "source": "Cosign",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-11-25"
-  },
-  {
    "title": "Crossplane v2.4.4",
    "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.4",
    "source": "Crossplane",
@@ -118,30 +214,6 @@
    "url": "https://github.com/crossplane/crossplane/releases/tag/v1.20.15",
    "source": "Crossplane",
    "category": "iac",
-   "kind": "release",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "Argo CD v3.6.3",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "Argo CD v3.5.9",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.9",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "Argo CD v3.4.15",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.15",
-   "source": "Argo CD",
-   "category": "cicd",
    "kind": "release",
    "date": "2026-11-24"
   },
@@ -176,14 +248,6 @@
    "category": "iac",
    "kind": "release",
    "date": "2026-11-23"
-  },
-  {
-   "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
-   "url": "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-20"
   },
   {
    "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
@@ -250,22 +314,6 @@
    "date": "2026-11-12"
   },
   {
-   "title": "OpenTofu v1.13.9",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.9",
-   "source": "OpenTofu",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-11-05"
-  },
-  {
-   "title": "OpenTofu v1.12.12",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.12",
-   "source": "OpenTofu",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-11-05"
-  },
-  {
    "title": "Trivy v0.76.2",
    "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.76.2",
    "source": "Trivy",
@@ -290,14 +338,6 @@
    "date": "2026-11-04"
   },
   {
-   "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-   "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-10-29"
-  },
-  {
    "title": "Falco 0.45.2",
    "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.2",
    "source": "Falco",
@@ -312,70 +352,6 @@
    "category": "cicd",
    "kind": "release",
    "date": "2026-10-26"
-  },
-  {
-   "title": "Karpenter v1.15.1",
-   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-   "source": "Karpenter",
-   "category": "k8s",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Karpenter v1.14.3",
-   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
-   "source": "Karpenter",
-   "category": "k8s",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Kyverno v1.19.2",
-   "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.2",
-   "source": "Kyverno",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Trivy v0.76.1",
-   "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.76.1",
-   "source": "Trivy",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-21"
-  },
-  {
-   "title": "K8sGPT v0.4.41",
-   "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.41",
-   "source": "K8sGPT",
-   "category": "ai",
-   "kind": "release",
-   "date": "2026-10-21"
-  },
-  {
-   "title": "Cosign v3.1.4",
-   "url": "https://github.com/sigstore/cosign/releases/tag/v3.1.4",
-   "source": "Cosign",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-20"
-  },
-  {
-   "title": "Falco 0.45.1",
-   "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.1",
-   "source": "Falco",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-19"
-  },
-  {
-   "title": "Karpenter v1.14.2",
-   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2",
-   "source": "Karpenter",
-   "category": "k8s",
-   "kind": "release",
-   "date": "2026-10-16"
   }
  ]
 }
