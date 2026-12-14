@@ -1,21 +1,141 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
   {
-   "title": "Choosing a vendor-neutral AI coding harness",
-   "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+   "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+   "url": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
-   "date": "2026-12-07"
+   "date": "2026-12-14"
   },
   {
-   "title": "CRI-O ended support for container-level restore",
-   "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+   "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+   "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
-   "date": "2026-12-04"
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+   "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+   "source": "HashiCorp Blog",
+   "category": "iac",
+   "kind": "news",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "More than fake nodes: Who uses KWOK and how",
+   "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Issue artifacts are now generally available",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "source": "GitHub Changelog",
+   "category": "cicd",
+   "kind": "news",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "View and remove organization access to your npm packages",
+   "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+   "source": "GitHub Changelog",
+   "category": "cicd",
+   "kind": "news",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Argo CD v3.6.6",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Argo CD v3.5.12",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.12",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Argo CD v3.4.18",
+   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.18",
+   "source": "Argo CD",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Flux v2.10.2",
+   "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2",
+   "source": "Flux",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+   "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Argo Rollouts v1.11.0",
+   "url": "https://github.com/argoproj/argo-rollouts/releases/tag/v1.11.0",
+   "source": "Argo Rollouts",
+   "category": "cicd",
+   "kind": "release",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+   "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+   "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+   "url": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-08"
   },
   {
    "title": "Karpenter v1.15.2",
@@ -42,38 +162,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Introducing AWS Credential Daemon",
-   "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
-   "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-   "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Accelerating the adoption of post-quantum cryptography",
-   "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-03"
-  },
-  {
    "title": "Cosign v2.6.6",
    "url": "https://github.com/sigstore/cosign/releases/tag/v2.6.6",
    "source": "Cosign",
@@ -90,50 +178,10 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Argo CD v3.6.4",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-12-02"
-  },
-  {
    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
    "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
    "source": "Kubernetes Blog",
    "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Argo CD v3.5.10",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.10",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Argo CD v3.4.16",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.16",
-   "source": "Argo CD",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
-   "source": "AWS What's New",
-   "category": "aws",
    "kind": "news",
    "date": "2026-12-01"
   },
@@ -160,14 +208,6 @@
    "category": "iac",
    "kind": "release",
    "date": "2026-11-30"
-  },
-  {
-   "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-11-29"
   },
   {
    "title": "Backstage v1.57.4",
@@ -266,14 +306,6 @@
    "date": "2026-11-20"
   },
   {
-   "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-   "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
-   "source": "HashiCorp Blog",
-   "category": "iac",
-   "kind": "news",
-   "date": "2026-11-18"
-  },
-  {
    "title": "Cilium 1.20.5",
    "url": "https://github.com/cilium/cilium/releases/tag/1.20.5",
    "source": "Cilium",
@@ -296,14 +328,6 @@
    "category": "sec",
    "kind": "release",
    "date": "2026-11-17"
-  },
-  {
-   "title": "Scheduling the removal of the kube-proxy IPVS backend",
-   "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-11-16"
   },
   {
    "title": "Kyverno v1.20.0",
@@ -336,22 +360,6 @@
    "category": "cicd",
    "kind": "release",
    "date": "2026-11-04"
-  },
-  {
-   "title": "Falco 0.45.2",
-   "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.2",
-   "source": "Falco",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-10-29"
-  },
-  {
-   "title": "Flux v2.10.0",
-   "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
-   "source": "Flux",
-   "category": "cicd",
-   "kind": "release",
-   "date": "2026-10-26"
   }
  ]
 }
