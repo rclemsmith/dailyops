@@ -1,61 +1,109 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "items": [
   {
-   "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
-   "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Managing vulnerabilities across the software lifecycle on AWS",
-   "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Istio PQC Update",
-   "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+   "title": "When can you retire a signing algorithm?",
+   "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
-   "date": "2026-12-18"
+   "date": "2026-12-25"
   },
   {
-   "title": "GitHub Apps now trust Actions workflows as credentials",
-   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-   "source": "GitHub Changelog",
-   "category": "cicd",
-   "kind": "news",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-   "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
-   "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+   "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+   "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
    "source": "CNCF Blog",
    "category": "k8s",
    "kind": "news",
-   "date": "2026-12-17"
+   "date": "2026-12-25"
+  },
+  {
+   "title": "How to build your own DBaaS",
+   "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+   "source": "CNCF Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Karpenter v1.16.0",
+   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.16.0",
+   "source": "Karpenter",
+   "category": "k8s",
+   "kind": "release",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenTofu v1.13.13",
+   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+   "source": "OpenTofu",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenTofu v1.12.15",
+   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.15",
+   "source": "OpenTofu",
+   "category": "iac",
+   "kind": "release",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+   "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+   "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+   "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+   "source": "Kubernetes Blog",
+   "category": "k8s",
+   "kind": "news",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+   "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+   "source": "AWS Security Blog",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+   "source": "AWS What's New",
+   "category": "aws",
+   "kind": "news",
+   "date": "2026-12-18"
   },
   {
    "title": "OpenTofu v1.13.12",
@@ -63,22 +111,6 @@
    "source": "OpenTofu",
    "category": "iac",
    "kind": "release",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "OpenTofu v1.12.14",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.14",
-   "source": "OpenTofu",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
-   "source": "AWS Security Blog",
-   "category": "aws",
-   "kind": "news",
    "date": "2026-12-17"
   },
   {
@@ -92,14 +124,6 @@
   {
    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-   "source": "AWS What's New",
-   "category": "aws",
-   "kind": "news",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
    "source": "AWS What's New",
    "category": "aws",
    "kind": "news",
@@ -138,22 +162,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Kubernetes v1.38: The Lotus of the Heart",
-   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-   "source": "Kubernetes Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
-   "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
-   "source": "CNCF Blog",
-   "category": "k8s",
-   "kind": "news",
-   "date": "2026-12-16"
-  },
-  {
    "title": "Karpenter v1.15.3",
    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.3",
    "source": "Karpenter",
@@ -164,14 +172,6 @@
   {
    "title": "Karpenter v1.14.5",
    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.5",
-   "source": "Karpenter",
-   "category": "k8s",
-   "kind": "release",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Karpenter v1.15.2",
-   "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
    "source": "Karpenter",
    "category": "k8s",
    "kind": "release",
@@ -258,14 +258,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "OpenTofu v1.13.11",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
-   "source": "OpenTofu",
-   "category": "iac",
-   "kind": "release",
-   "date": "2026-11-30"
-  },
-  {
    "title": "Backstage v1.57.4",
    "url": "https://github.com/backstage/backstage/releases/tag/v1.57.4",
    "source": "Backstage",
@@ -328,14 +320,6 @@
    "category": "cicd",
    "kind": "release",
    "date": "2026-11-20"
-  },
-  {
-   "title": "Kyverno v1.20.0",
-   "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
-   "source": "Kyverno",
-   "category": "sec",
-   "kind": "release",
-   "date": "2026-11-12"
   }
  ]
 }
